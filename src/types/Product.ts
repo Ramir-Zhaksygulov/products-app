@@ -1,0 +1,13 @@
+export interface Product {
+  id: number;
+  title: string;
+  description: string;
+  price: number;
+  category: string;
+  thumbnail: string;
+  images: string[];
+  rating: number;
+  brand: string;
+  stock: number;
+  isLiked: boolean;
+}

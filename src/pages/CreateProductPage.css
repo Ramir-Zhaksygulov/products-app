@@ -1,0 +1,76 @@
+.create-product {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.create-product h1 {
+  margin-bottom: 28px;
+  text-align: center;
+  font-size: 28px;
+  color: #222;
+}
+
+.create-product form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.create-product label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.create-product input,
+.create-product textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 400;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.create-product input:focus,
+.create-product textarea:focus {
+  border-color: #2563eb;
+}
+
+.create-product textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.create-product button {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.create-product button:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 650px) {
+  .create-product {
+    margin: 20px 16px;
+    padding: 22px;
+  }
+}
